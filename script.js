@@ -31,8 +31,8 @@
     nodes.forEach(node => { node.textContent = node.dataset[value]; });
     attributeTranslations.forEach(item => item.node.setAttribute(item.attribute, item[value]));
     document.title = value === 'en'
-      ? 'Xianchao Zeng | Robot Learning'
-      : '曾宪超 | 机器人学习';
+      ? 'Xianchao Zeng'
+      : '曾宪超｜个人主页';
     const currentUrl = new URL(window.location.href);
     currentUrl.searchParams.set('lang', value);
     try { history.replaceState(null, '', currentUrl); } catch {}
